@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>News Vocab Briefing</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>News Vocab</h1>
+      <p id="meta-line" class="meta">読み込み中...</p>
+    </div>
+    <button id="copy-rss-btn" class="btn-ghost" type="button" title="Apple Podcasts 登録用 RSS URL をコピー">
+      RSSコピー
+    </button>
+  </header>
+
+  <main class="container">
+    <!-- 再生パネル（MP3なので画面オフ・ポケット再生に対応） -->
+    <section class="panel" aria-label="音声ブリーフィング">
+      <div class="mode-row">
+        <button id="play-preview-btn" class="btn-primary" type="button">
+          ▶ 聞く前予習
+        </button>
+        <button id="play-review-btn" class="btn-secondary" type="button">
+          ▶ 耳だけ復習
+        </button>
+      </div>
+      <div id="player-wrap" class="player-wrap hidden">
+        <div id="now-playing" class="now-playing"></div>
+        <audio id="audio-player" controls preload="none"></audio>
+      </div>
+      <div id="speed-row" class="speed-row">
+        <span>速度:</span>
+        <button class="chip speed-btn" data-rate="0.9" type="button">0.9x</button>
+        <button class="chip speed-btn active" data-rate="1.0" type="button">1.0x</button>
+        <button class="chip speed-btn" data-rate="1.15" type="button">1.15x</button>
+        <button class="chip speed-btn" data-rate="1.3" type="button">1.3x</button>
+      </div>
+    </section>
+
+    <!-- 本番ポッドキャスト（最新回） -->
+    <section id="episodes-section" class="panel compact-panel" aria-label="本番ポッドキャスト">
+      <div class="section-head">
+        <h2>本番エピソード</h2>
+      </div>
+      <div id="episodes-list" class="episodes-list"></div>
+    </section>
+
+    <!-- 集積データベース -->
+    <section class="panel compact-panel" aria-label="表現一覧">
+      <div class="section-head">
+        <h2>集積表現 <span id="item-count" class="count-badge">0</span></h2>
+        <button id="export-csv-btn" class="btn-link" type="button">CSV保存</button>
+      </div>
+
+      <input
+        id="search-input"
+        class="search-input"
+        type="search"
+        placeholder="表現・意味・例文で検索..."
+        autocomplete="off"
+      />
+
+      <div class="filter-row" role="tablist">
+        <button class="chip filter-btn active" data-filter="active" type="button">未定着</button>
+        <button class="chip filter-btn" data-filter="phrase" type="button">表現</button>
+        <button class="chip filter-btn" data-filter="abc" type="button">ABC</button>
+        <button class="chip filter-btn" data-filter="npr" type="button">Up First</button>
+        <button class="chip filter-btn" data-filter="all" type="button">すべて</button>
+      </div>
+
+      <ul id="vocab-list" class="vocab-list"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
