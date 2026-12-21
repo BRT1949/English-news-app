@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>My News Vocab Briefing</title>
+    <link>https://BRT1949.github.io/English-news-app</link>
+    <language>ja</language>
+    <description>Daily hands-free English news vocabulary preview and review for ABC World News Tonight &amp; Up First.</description>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:17 +0000</lastBuildDate>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[2026-12-20] 聞く前予習 (9表現)</title>
+      <description>choices / troops / maintain / immigration / eligible / portion / tax-deductible / author-focused / deductibility</description>
+      <guid isPermaLink="false">preview-2026-12-20</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:10 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-20.mp3" length="691344" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>[2026-12-20] 耳だけ復習 (8表現)</title>
+      <description>deductibility / author-focused / tax-deductible / portion / eligible / immigration / maintain / troops</description>
+      <guid isPermaLink="false">review-2026-12-20</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:17 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-20.mp3" length="625536" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
