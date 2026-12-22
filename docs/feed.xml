@@ -5,21 +5,21 @@
     <link>https://BRT1949.github.io/English-news-app</link>
     <language>ja</language>
     <description>Daily hands-free English news vocabulary preview and review for ABC World News Tonight &amp; Up First.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:28:48 +0000</lastBuildDate>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>[2026-12-20] 聞く前予習 (9表現)</title>
-      <description>choices / troops / maintain / immigration / eligible / portion / tax-deductible / author-focused / deductibility</description>
-      <guid isPermaLink="false">preview-2026-12-20</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:10 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-20.mp3" length="691344" type="audio/mpeg" />
+      <title>[2026-12-22] 聞く前予習 (8表現)</title>
+      <description>correspondent / behind-the-scenes / participating / contribution / immediately / experiences / economists / regarding</description>
+      <guid isPermaLink="false">preview-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 02:28:42 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-22.mp3" length="602640" type="audio/mpeg" />
     </item>
     <item>
-      <title>[2026-12-20] 耳だけ復習 (8表現)</title>
-      <description>deductibility / author-focused / tax-deductible / portion / eligible / immigration / maintain / troops</description>
-      <guid isPermaLink="false">review-2026-12-20</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:17 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-20.mp3" length="625536" type="audio/mpeg" />
+      <title>[2026-12-22] 耳だけ復習 (8表現)</title>
+      <description>immigration / tax-deductible / portion / choices / maintain / regarding / economists / experiences</description>
+      <guid isPermaLink="false">review-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 02:28:48 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-22.mp3" length="553392" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
