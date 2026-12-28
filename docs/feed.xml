@@ -5,21 +5,21 @@
     <link>https://BRT1949.github.io/English-news-app</link>
     <language>ja</language>
     <description>Daily hands-free English news vocabulary preview and review for ABC World News Tonight &amp; Up First.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:23:25 +0000</lastBuildDate>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>[2026-12-27] 聞く前予習 (4表現)</title>
-      <description>unanimously / re-build / passing / department</description>
-      <guid isPermaLink="false">preview-2026-12-27</guid>
-      <pubDate>Sun, 27 Dec 2026 00:12:40 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-27.mp3" length="360000" type="audio/mpeg" />
+      <title>[2026-12-28] 聞く前予習 (8表現)</title>
+      <description>interviews / represent / favorites / produced / advisor / subject / expires / acknowledgment</description>
+      <guid isPermaLink="false">preview-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:23:17 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-28.mp3" length="590976" type="audio/mpeg" />
     </item>
     <item>
-      <title>[2026-12-27] 耳だけ復習 (8表現)</title>
-      <description>charged / duration / predictions / announcer / author-focused / department / passing / re-build</description>
-      <guid isPermaLink="false">review-2026-12-27</guid>
-      <pubDate>Sun, 27 Dec 2026 00:12:48 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-27.mp3" length="596736" type="audio/mpeg" />
+      <title>[2026-12-28] 耳だけ復習 (8表現)</title>
+      <description>existing / passing / exclusive / maintain / slightly / acknowledgment / expires / subject</description>
+      <guid isPermaLink="false">review-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:23:25 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-28.mp3" length="622800" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
