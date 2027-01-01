@@ -5,21 +5,21 @@
     <link>https://BRT1949.github.io/English-news-app</link>
     <language>ja</language>
     <description>Daily hands-free English news vocabulary preview and review for ABC World News Tonight &amp; Up First.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:44:48 +0000</lastBuildDate>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>[2026-12-31] 聞く前予習 (8表現)</title>
-      <description>appearances / featuring / midterms / developments / automation / receiving / detailing / redeeming</description>
-      <guid isPermaLink="false">preview-2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 01:24:45 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2026-12-31.mp3" length="730944" type="audio/mpeg" />
+      <title>[2027-01-01] 聞く前予習 (8表現)</title>
+      <description>curtain / stories / underlying / electoral / alongside / wellbeing / favorite / programs</description>
+      <guid isPermaLink="false">preview-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 01:44:37 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2027-01-01.mp3" length="687024" type="audio/mpeg" />
     </item>
     <item>
-      <title>[2026-12-31] 耳だけ復習 (8表現)</title>
-      <description>contribution / correspondents / strategies / economists / stations / redeeming / detailing / receiving</description>
-      <guid isPermaLink="false">review-2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 01:24:53 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2026-12-31.mp3" length="649584" type="audio/mpeg" />
+      <title>[2027-01-01] 耳だけ復習 (8表現)</title>
+      <description>duration / geopolitical / upcoming / articles / appearances / programs / favorite / wellbeing</description>
+      <guid isPermaLink="false">review-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 01:44:48 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2027-01-01.mp3" length="585792" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
