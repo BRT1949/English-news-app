@@ -5,21 +5,21 @@
     <link>https://BRT1949.github.io/English-news-app</link>
     <language>ja</language>
     <description>Daily hands-free English news vocabulary preview and review for ABC World News Tonight &amp; Up First.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 01:44:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:45:25 +0000</lastBuildDate>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>[2027-01-01] 聞く前予習 (8表現)</title>
-      <description>curtain / stories / underlying / electoral / alongside / wellbeing / favorite / programs</description>
-      <guid isPermaLink="false">preview-2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 01:44:37 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2027-01-01.mp3" length="687024" type="audio/mpeg" />
+      <title>[2027-01-02] 聞く前予習 (8表現)</title>
+      <description>moments / districts / curiosity / reporters / requires / required / services / benefits</description>
+      <guid isPermaLink="false">preview-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:45:16 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/preview-2027-01-02.mp3" length="744768" type="audio/mpeg" />
     </item>
     <item>
-      <title>[2027-01-01] 耳だけ復習 (8表現)</title>
-      <description>duration / geopolitical / upcoming / articles / appearances / programs / favorite / wellbeing</description>
-      <guid isPermaLink="false">review-2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 01:44:48 +0000</pubDate>
-      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2027-01-01.mp3" length="585792" type="audio/mpeg" />
+      <title>[2027-01-02] 耳だけ復習 (8表現)</title>
+      <description>re-build / articles / redeeming / station / exclusive / benefits / services / required</description>
+      <guid isPermaLink="false">review-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:45:25 +0000</pubDate>
+      <enclosure url="https://BRT1949.github.io/English-news-app/audio/review-2027-01-02.mp3" length="616464" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
